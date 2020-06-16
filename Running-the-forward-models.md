@@ -4,7 +4,7 @@ All programs are written in C using the PETSc library. PETSc along with all opti
 <br><br>
 ## Full Array Fresnel Multislice :
 ### Software required :
-The source code for full array fresnel multislice is available at `xwp_petsc/forward/2d/ms/`. The program `ex_matter_repeat.c` simulates the case where the test object does not have any variations along the direction of propagation (like a zone plate). Compiling this program requires a build of PETSc with the FFTW interface and the complex scalar type (and it's good to have the debugging options turned off and int64 indices turned on). Older versions of PETSc have bugs related to the PETSc-FFTW interface so the use of version 3.13 is suggested. 
+The source code for full array fresnel multislice is available at `xwp_petsc/forward/2d/ms/`. The program `ex_matter_repeat.c` simulates the case where the test object does not have any variations along the direction of propagation (like a zone plate). Compiling this program requires a build of PETSc with the FFTW interface and the complex scalar type (and it's good to have the debugging options turned off and int64 indices turned on). Older versions of PETSc have bugs related to the PETSc-FFTW interface so the use of version 3.13 or above is suggested. 
 
 ### Compiling and running the program :
 Once PETSc has been installed ensure that the environment variables `PETSC_ARCH/PETSC_DIR` are set. The `makefile` present in the same directory can then be used to generate the executable. This executable can then be run by : 
