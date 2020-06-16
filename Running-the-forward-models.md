@@ -57,7 +57,7 @@ And to run with asm preconditioning, the preconditioner options used are :
         -pc_asm_overlap 2 \
         -sub_pc_type ilu \
 ```
-All the options can be directly baked into the program by editing the source code or using a PETSc options file. The meaning of the various linear solver options can be gleaned from the [PETSc manual](https://www.mcs.anl.gov/petsc/petsc-master/docs/manual.pdf) and 
+All the options can be directly baked into the program by editing the source code or using a PETSc options file. The meaning of the various linear solver options can be gleaned from the [PETSc manual](https://www.mcs.anl.gov/petsc/petsc-master/docs/manual.pdf) and [man pages](https://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/singleindex.html).
 
 When using a large number of nodes the option `-pc_gamg_process_eq_limit` can be used for better runtimes. If using the Cray-MPI library, MPICH rank reordering leads to efficient communication patterns. For more details refer to [this talk](https://www.alcf.anl.gov/support-center/training-assets/mpi-optimization) and [man pages](https://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/singleindex.html). 
 
