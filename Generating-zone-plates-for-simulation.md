@@ -2,4 +2,4 @@ The folder `xwp_petsc/zp_database/4096x4096/` has a set of ipython notebooks tha
 
 The additional notebooks present here are : `zp_hdf5_dmda.ipynb` and `zp_hdf5_ms.ipynb`. These take the zone plate pattern (stored in `.npy` format), perform some pre-processing and store the data as hdf5 files for parallel reading by the respective simulation routines. 
 
-A [conda environment file](https://github.com/s-sajid-ali/xwp_petsc/blob/main/zp_database/py3.yml) is provided to ensure reproducibility.
+A conda environment file is provided (at ` xwp_petsc/zp_database/py3.yml`) to ensure reproducibility.
