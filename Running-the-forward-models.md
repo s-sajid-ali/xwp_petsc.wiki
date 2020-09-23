@@ -1,4 +1,6 @@
-
+## Preface:
+This wiki page is intended to be used as an accompaniment to [this release](https://github.com/s-sajid-ali/xwp_petsc/releases/tag/1.0) for the purpose of computational reproducibility and as a resource for anyone looking to implement similar methods.
+<br><br>
 ## General background :
 All programs are written in C using the PETSc library. PETSc along with all optional dependencies (like hdf5, fftw, etc) can be installed using the [spack package manager](https://github.com/spack/spack/). An alternate is to install PETSc directly from source [as described here](https://www.mcs.anl.gov/petsc/documentation/installation.html). The command line scripts shown below will help one in getting started with running these programs but optimal performance requires further tuning. (NUMA effects, Affinity settings, MPI rank pinning, etc)
 <br><br>
